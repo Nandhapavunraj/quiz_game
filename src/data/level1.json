@@ -1,0 +1,139 @@
+{
+  "level": 1,
+  "difficulty": "easy",
+  "timePerQuestion": 20,
+  "passingScore": 60,
+  "totalQuestions": 10,
+  "questions": [
+    {
+      "id": 1,
+      "domain": "Computer Fundamentals",
+      "question": "What does CPU stand for?",
+      "options": [
+        "Central Processing Unit",
+        "Computer Personal Unit",
+        "Central Program Utility",
+        "Computer Processing Unit"
+      ],
+      "correctAnswer": 0,
+      "explanation": "CPU stands for Central Processing Unit, the primary component of a computer that performs instructions."
+    },
+    {
+      "id": 2,
+      "domain": "Computer Fundamentals",
+      "question": "Which of the following is a primary memory?",
+      "options": [
+        "Hard Disk",
+        "RAM",
+        "USB Drive",
+        "CD-ROM"
+      ],
+      "correctAnswer": 1,
+      "explanation": "RAM (Random Access Memory) is a type of primary memory that provides temporary storage for active programs and data."
+    },
+    {
+      "id": 3,
+      "domain": "C/C++",
+      "question": "Which operator is used to access the address of a variable in C?",
+      "options": [
+        "*",
+        "&",
+        "#",
+        "@"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The & (ampersand) operator is used to get the address of a variable in C/C++."
+    },
+    {
+      "id": 4,
+      "domain": "C/C++",
+      "question": "What is the correct syntax for declaring a pointer in C?",
+      "options": [
+        "int ptr;",
+        "int *ptr;",
+        "pointer int ptr;",
+        "int &ptr;"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A pointer is declared using the asterisk (*) symbol before the variable name."
+    },
+    {
+      "id": 5,
+      "domain": "Java",
+      "question": "Which of these is a valid access modifier in Java?",
+      "options": [
+        "protected",
+        "secure",
+        "hidden",
+        "internal"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Java has four access modifiers: public, private, protected, and default (package-private)."
+    },
+    {
+      "id": 6,
+      "domain": "Java",
+      "question": "What is the parent class of all classes in Java?",
+      "options": [
+        "String",
+        "Main",
+        "Object",
+        "System"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The Object class is the root of the class hierarchy in Java. Every class has Object as a superclass."
+    },
+    {
+      "id": 7,
+      "domain": "React.js",
+      "question": "Which hook is used to manage state in React functional components?",
+      "options": [
+        "useEffect",
+        "useState",
+        "useContext",
+        "useRef"
+      ],
+      "correctAnswer": 1,
+      "explanation": "useState is a React Hook that lets you add state to functional components."
+    },
+    {
+      "id": 8,
+      "domain": "React.js",
+      "question": "What does JSX stand for?",
+      "options": [
+        "JavaScript XML",
+        "Java Syntax Extension",
+        "JavaScript Extension",
+        "Java XML"
+      ],
+      "correctAnswer": 0,
+      "explanation": "JSX stands for JavaScript XML. It allows us to write HTML-like code in JavaScript."
+    },
+    {
+      "id": 9,
+      "domain": "Interview Questions",
+      "question": "What does OOP stand for?",
+      "options": [
+        "Object Oriented Programming",
+        "Operator Overloading Principle",
+        "Object Output Protocol",
+        "Organized Operation Process"
+      ],
+      "correctAnswer": 0,
+      "explanation": "OOP stands for Object Oriented Programming, a programming paradigm based on objects."
+    },
+    {
+      "id": 10,
+      "domain": "Interview Questions",
+      "question": "Which data structure follows LIFO (Last In First Out) principle?",
+      "options": [
+        "Queue",
+        "Stack",
+        "Array",
+        "Linked List"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Stack follows the LIFO principle where the last element added is the first one to be removed."
+    }
+  ]
+}

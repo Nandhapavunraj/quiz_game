@@ -1,0 +1,204 @@
+{
+    "level": 3,
+    "difficulty": "hard",
+    "timePerQuestion": 10,
+    "passingScore": 80,
+    "totalQuestions": 15,
+    "questions": [
+        {
+            "id": 1,
+            "domain": "Computer Fundamentals",
+            "question": "What is a deadlock in operating systems?",
+            "options": [
+                "When a process runs indefinitely",
+                "When processes wait for each other's resources indefinitely",
+                "When CPU usage is 100%",
+                "When memory is full"
+            ],
+            "correctAnswer": 1,
+            "explanation": "Deadlock occurs when processes are waiting for resources held by each other, creating a circular wait."
+        },
+        {
+            "id": 2,
+            "domain": "Computer Fundamentals",
+            "question": "What is the CAP theorem in distributed systems?",
+            "options": [
+                "Cache, API, Protocol",
+                "Consistency, Availability, Partition tolerance",
+                "Central, Automated, Parallel",
+                "Compute, Allocate, Process"
+            ],
+            "correctAnswer": 1,
+            "explanation": "CAP theorem states you can only guarantee 2 of 3: Consistency, Availability, Partition tolerance."
+        },
+        {
+            "id": 3,
+            "domain": "Computer Fundamentals",
+            "question": "Which normal form eliminates transitive dependencies?",
+            "options": [
+                "1NF",
+                "2NF",
+                "3NF",
+                "BCNF"
+            ],
+            "correctAnswer": 2,
+            "explanation": "Third Normal Form (3NF) eliminates transitive dependencies between non-key attributes."
+        },
+        {
+            "id": 4,
+            "domain": "C/C++",
+            "question": "What is the diamond problem in C++ multiple inheritance?",
+            "options": [
+                "Memory leak issue",
+                "Ambiguity when inheriting from same base class via multiple paths",
+                "Syntax error with diamonds",
+                "Performance bottleneck"
+            ],
+            "correctAnswer": 1,
+            "explanation": "The diamond problem occurs when a class inherits from two classes that share a common base class."
+        },
+        {
+            "id": 5,
+            "domain": "C/C++",
+            "question": "What does RAII stand for in C++?",
+            "options": [
+                "Random Access Immediate Initialization",
+                "Resource Acquisition Is Initialization",
+                "Runtime Allocation and Implementation",
+                "Recursive Algorithm Instantiation Interface"
+            ],
+            "correctAnswer": 1,
+            "explanation": "RAII ties resource lifetime to object lifetime, ensuring automatic cleanup."
+        },
+        {
+            "id": 6,
+            "domain": "C/C++",
+            "question": "What is std::move() used for in C++11?",
+            "options": [
+                "To copy objects",
+                "To enable move semantics and transfer ownership",
+                "To delete objects",
+                "To allocate memory"
+            ],
+            "correctAnswer": 1,
+            "explanation": "std::move() casts an object to an rvalue reference, enabling move semantics for efficient transfers."
+        },
+        {
+            "id": 7,
+            "domain": "Java",
+            "question": "What is the difference between '==' and 'equals()' in Java?",
+            "options": [
+                "No difference",
+                "== compares references, equals() compares content",
+                "== is faster always",
+                "equals() is deprecated"
+            ],
+            "correctAnswer": 1,
+            "explanation": "== compares object references (memory addresses), while equals() compares object content."
+        },
+        {
+            "id": 8,
+            "domain": "Java",
+            "question": "What is the Java Memory Model (JMM)?",
+            "options": [
+                "Garbage collection algorithm",
+                "Specification for thread interaction through memory",
+                "Heap size configuration",
+                "Memory allocation strategy"
+            ],
+            "correctAnswer": 1,
+            "explanation": "JMM defines how threads interact through memory and what behaviors are allowed in concurrent execution."
+        },
+        {
+            "id": 9,
+            "domain": "Java",
+            "question": "What is a ConcurrentModificationException in Java?",
+            "options": [
+                "Thread deadlock",
+                "Exception thrown when collection is modified during iteration",
+                "Memory overflow",
+                "Class loading error"
+            ],
+            "correctAnswer": 1,
+            "explanation": "This exception is thrown when a collection is structurally modified while iterating over it (except via iterator)."
+        },
+        {
+            "id": 10,
+            "domain": "React.js",
+            "question": "What is the purpose of React.memo()?",
+            "options": [
+                "To store component state",
+                "To prevent unnecessary re-renders via memoization",
+                "To create refs",
+                "To manage side effects"
+            ],
+            "correctAnswer": 1,
+            "explanation": "React.memo() is a HOC that memoizes components, preventing re-renders when props haven't changed."
+        },
+        {
+            "id": 11,
+            "domain": "React.js",
+            "question": "What problem does useCallback solve?",
+            "options": [
+                "State management",
+                "Prevents function recreation on every render",
+                "API calls",
+                "Routing"
+            ],
+            "correctAnswer": 1,
+            "explanation": "useCallback memoizes functions, preventing recreation on every render and helping optimize child components."
+        },
+        {
+            "id": 12,
+            "domain": "React.js",
+            "question": "What is React Suspense used for?",
+            "options": [
+                "Error handling",
+                "Handling async operations and code splitting",
+                "State management",
+                "Form validation"
+            ],
+            "correctAnswer": 1,
+            "explanation": "Suspense allows components to 'wait' for something before rendering, useful for code splitting and data fetching."
+        },
+        {
+            "id": 13,
+            "domain": "Interview Questions",
+            "question": "In a consistent hashing system, what is the primary benefit?",
+            "options": [
+                "Faster queries",
+                "Minimal redistribution when nodes are added/removed",
+                "Better security",
+                "Lower memory usage"
+            ],
+            "correctAnswer": 1,
+            "explanation": "Consistent hashing minimizes key redistribution when the number of nodes changes."
+        },
+        {
+            "id": 14,
+            "domain": "Interview Questions",
+            "question": "What is the space complexity of merge sort?",
+            "options": [
+                "O(1)",
+                "O(log n)",
+                "O(n)",
+                "O(n²)"
+            ],
+            "correctAnswer": 2,
+            "explanation": "Merge sort requires O(n) auxiliary space for the temporary arrays used during merging."
+        },
+        {
+            "id": 15,
+            "domain": "Interview Questions",
+            "question": "What does eventual consistency mean in distributed systems?",
+            "options": [
+                "Data is always consistent",
+                "Data will become consistent over time if no new updates are made",
+                "Data is never consistent",
+                "Only one copy of data exists"
+            ],
+            "correctAnswer": 1,
+            "explanation": "Eventual consistency guarantees that if no new updates are made, all replicas will eventually converge to the same value."
+        }
+    ]
+}

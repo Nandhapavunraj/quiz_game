@@ -1,0 +1,165 @@
+{
+    "level": 2,
+    "difficulty": "medium",
+    "timePerQuestion": 15,
+    "passingScore": 70,
+    "totalQuestions": 12,
+    "questions": [
+        {
+            "id": 1,
+            "domain": "Computer Fundamentals",
+            "question": "What is the purpose of a primary key in a database?",
+            "options": [
+                "To encrypt data",
+                "To uniquely identify each record",
+                "To speed up queries",
+                "To create relationships"
+            ],
+            "correctAnswer": 1,
+            "explanation": "A primary key uniquely identifies each record in a database table."
+        },
+        {
+            "id": 2,
+            "domain": "Computer Fundamentals",
+            "question": "Which OSI layer is responsible for routing?",
+            "options": [
+                "Data Link Layer",
+                "Transport Layer",
+                "Network Layer",
+                "Session Layer"
+            ],
+            "correctAnswer": 2,
+            "explanation": "The Network Layer (Layer 3) is responsible for routing packets across networks."
+        },
+        {
+            "id": 3,
+            "domain": "C/C++",
+            "question": "What will be the output of: int *p; int a=5; p=&a; printf(\"%d\", *p);",
+            "options": [
+                "Address of a",
+                "5",
+                "Garbage value",
+                "Compilation error"
+            ],
+            "correctAnswer": 1,
+            "explanation": "*p dereferences the pointer, giving the value stored at that address, which is 5."
+        },
+        {
+            "id": 4,
+            "domain": "C/C++",
+            "question": "Which function is used to allocate memory dynamically in C?",
+            "options": [
+                "alloc()",
+                "malloc()",
+                "memory()",
+                "new()"
+            ],
+            "correctAnswer": 1,
+            "explanation": "malloc() is used for dynamic memory allocation in C."
+        },
+        {
+            "id": 5,
+            "domain": "C/C++",
+            "question": "What is a virtual function in C++?",
+            "options": [
+                "A function that doesn't exist",
+                "A function used for polymorphism",
+                "A static function",
+                "A friend function"
+            ],
+            "correctAnswer": 1,
+            "explanation": "Virtual functions enable runtime polymorphism in C++ through late binding."
+        },
+        {
+            "id": 6,
+            "domain": "Java",
+            "question": "Which exception is thrown when dividing by zero in Java?",
+            "options": [
+                "NullPointerException",
+                "ArithmeticException",
+                "NumberFormatException",
+                "IllegalArgumentException"
+            ],
+            "correctAnswer": 1,
+            "explanation": "ArithmeticException is thrown for arithmetic errors like division by zero."
+        },
+        {
+            "id": 7,
+            "domain": "Java",
+            "question": "What is the difference between ArrayList and LinkedList?",
+            "options": [
+                "ArrayList is faster for random access",
+                "LinkedList is always faster",
+                "They are identical",
+                "ArrayList can't store objects"
+            ],
+            "correctAnswer": 0,
+            "explanation": "ArrayList provides O(1) random access, while LinkedList is better for insertions/deletions."
+        },
+        {
+            "id": 8,
+            "domain": "Java",
+            "question": "What does the 'synchronized' keyword do in Java?",
+            "options": [
+                "Makes code faster",
+                "Prevents concurrent access",
+                "Creates a new thread",
+                "Stops execution"
+            ],
+            "correctAnswer": 1,
+            "explanation": "The synchronized keyword prevents multiple threads from accessing a resource simultaneously."
+        },
+        {
+            "id": 9,
+            "domain": "React.js",
+            "question": "When does useEffect run by default?",
+            "options": [
+                "Only on mount",
+                "Only on unmount",
+                "After every render",
+                "Never"
+            ],
+            "correctAnswer": 2,
+            "explanation": "useEffect runs after every render by default unless you specify dependencies."
+        },
+        {
+            "id": 10,
+            "domain": "React.js",
+            "question": "What is the purpose of keys in React lists?",
+            "options": [
+                "For styling",
+                "To identify which items changed",
+                "For encryption",
+                "To improve SEO"
+            ],
+            "correctAnswer": 1,
+            "explanation": "Keys help React identify which items have changed, been added, or removed for efficient updates."
+        },
+        {
+            "id": 11,
+            "domain": "Interview Questions",
+            "question": "What is the time complexity of binary search?",
+            "options": [
+                "O(n)",
+                "O(log n)",
+                "O(n²)",
+                "O(1)"
+            ],
+            "correctAnswer": 1,
+            "explanation": "Binary search has O(log n) time complexity as it halves the search space in each step."
+        },
+        {
+            "id": 12,
+            "domain": "Interview Questions",
+            "question": "Which design pattern ensures a class has only one instance?",
+            "options": [
+                "Factory",
+                "Singleton",
+                "Observer",
+                "Decorator"
+            ],
+            "correctAnswer": 1,
+            "explanation": "The Singleton pattern restricts instantiation of a class to a single instance."
+        }
+    ]
+}
